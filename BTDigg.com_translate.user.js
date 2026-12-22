@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         BTDigg Korean to English UI Translator
 // @namespace    pk-userscripts-collection
-// @version      1.0
+// @version      1.1
 // @description  Translates BTDigg interface from Korean to English and centers results across all pages
 // @author       pKajan
 // @match        *://*.btdig.com/*
@@ -98,6 +98,7 @@
         { regex: /개의 결과가 있습니다/g, replacement: 'results found' },
         { regex: /(\d+)년 전 발견/g, replacement: 'found $1 years ago' },
         { regex: /(\d+)개월 전 발견/g, replacement: 'found $1 months ago' },
+        { regex: /주 전 발견/g, replacement: ' weeks ago' },
         { regex: /(\d+)일 전 발견/g, replacement: 'found $1 days ago' },
         { regex: /(\d+)시간 전 발견/g, replacement: 'found $1 hours ago' },
         { regex: /(\d+)분 전 발견/g, replacement: 'found $1 minutes ago' },
