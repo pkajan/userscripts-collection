@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         BTDigg Korean to English UI Translator
 // @namespace    pk-userscripts-collection
-// @version      1.1
+// @version      1.2
 // @description  Translates BTDigg interface from Korean to English and centers results across all pages
 // @author       pKajan
 // @match        *://*.btdig.com/*
@@ -33,11 +33,49 @@
             margin: 0 auto !important;
             box-sizing: border-box !important;
         }
+
+        /* Vyhľadávací formulár: input vľavo, tlačidlo Search jasne za ním */
         form[action="/search"] > div > table {
             width: 100% !important;
-            table-layout: fixed !important;
+            table-layout: auto !important;
             margin: 0 auto !important;
+            box-sizing: border-box !important;
         }
+        form[action="/search"] tr:first-child > td:first-child {
+            width: 100% !important;
+            padding-right: 10px !important;
+            box-sizing: border-box !important;
+        }
+        form[action="/search"] #q {
+            width: 100% !important;
+            min-width: 0 !important;
+            max-width: none !important;
+            height: 38px !important;
+            padding: 6px 12px !important;
+            font-size: 16px !important;
+            box-sizing: border-box !important;
+        }
+        form[action="/search"] tr:first-child > td:last-child {
+            width: 1% !important;
+            white-space: nowrap !important;
+            vertical-align: middle !important;
+            padding-left: 0 !important;
+        }
+        form[action="/search"] input[type="submit"] {
+            position: relative !important;
+            left: auto !important;
+            right: auto !important;
+            margin-left: 8px !important;
+            height: 38px !important;
+            padding: 0 22px !important;
+            font-size: 15px !important;
+            font-weight: 600 !important;
+            line-height: 1 !important;
+            cursor: pointer !important;
+            box-sizing: border-box !important;
+            white-space: nowrap !important;
+        }
+
         /* Zamedzenie rozťahovania výsledkov najdlhším textom */
         div[style*="display:table;width:100%;text-align:start"] {
             display: block !important;
